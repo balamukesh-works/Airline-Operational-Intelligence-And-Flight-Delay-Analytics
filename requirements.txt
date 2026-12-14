@@ -1,0 +1,12 @@
+Project Requirements 
+Python Libraries and Their Applications
+
+| Library | Application in This Project |
+|---|---|
+| Pandas | Loading, cleaning, transforming, filtering and analysing airline flight records. |
+| NumPy | Supporting numerical computations and array-based operations during data analysis. |
+| Matplotlib | Creating analytical charts to present flight performance and operational trends. |
+| Seaborn | Developing statistical visualizations to examine patterns, distributions and relationships in flight data. |
+| Plotly | Creating interactive visualizations to explore airline operational performance and analytical findings. |
+| Jupyter | Providing the notebook environment for executing and documenting the project's analysis. |
+| IPykernel | Enabling Python code execution within the Jupyter Notebook environment. |
